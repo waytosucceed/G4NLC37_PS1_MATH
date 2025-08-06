@@ -1,0 +1,163 @@
+{
+  "heading": "3D Shapes",
+  "topics": [
+    {
+      "heading": "3D Shapes",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "The chest released a floating pattern and whispered: \"Which net will form this mysterious box when folded?\"<br><img width='30%' src='./assests/images/1.png'>",
+    "options": [
+      {"image": "./assests/option/1.png"},
+      {"image": "./assests/option/2.png"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": "A glowing scroll appeared saying: \"Find which figure this magical net will create.\"<br><img width='30%' src='./assests/images/2.png'>",
+    "options": [
+      {"image": "./assests/option/3.png"},
+      {"image": "./assests/option/4.png"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": "Another puzzle floated up with four choices: \"Which figure will this net make?\"<br><img width='30%' src='./assests/images/3.png'>",
+    "options": [
+      {"text": "Square pyramid"},
+      {"text": "Rectangular prism"},
+      {"text": "Triangular prism"},
+      {"text": "Cone"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": "The chest flashed bright and asked: \"Which of these will this secret net transform into?\"<br><img width='30%' src='./assests/images/4.png'>",
+    "options": [
+      {"text": "Cylinder"},
+      {"text": "Triangular prism"},
+      {"text": "Rectangular prism"},
+      {"text": "Cone"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": "The air shimmered and the voice whispered: \"Guess which figure will appear once this puzzling net is folded?\"<br><img width='30%' src='./assests/images/5.png'>",
+    "options": [
+      {"text": "Cuboid"},
+      {"text": "Cylinder"},
+      {"text": "Pyramid"},
+      {"text": "Sphere"}
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 6,
+    "question": "Four glowing nets floated up: \"Choose the one that will make a cylinder.\"",
+    "options": [
+      {"image": "./assests/option/5.png"},
+      {"image": "./assests/option/6.png"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": "Which figure does this net form?<br><img width='30%' src='./assests/images/6.png'>",
+    "options": [
+      {"text": "Cube"},
+      {"text": "Pyramid"},
+      {"text": "Rectangular prism"},
+      {"text": "Triangular prism"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": "Which is the net of a cube?",
+    "options": [
+      {"image": "./assests/option/7.png"},
+      {"image": "./assests/option/8.png"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": "A glowing letter spun in the air: \"What action was done to this letter to make it look this way?\"<br><img width='40%' src='./assests/images/7.png'>",
+    "options": [
+      {"text": "Turn"},
+      {"text": "Slide"},
+      {"text": "Flip"}
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": "Another letter shimmered in the air: \"What has been done to this letter?\"<br><img width='50%' src='./assests/images/8.png'>",
+    "options": [
+      {"text": "Turn"},
+      {"text": "Slide"},
+      {"text": "Flip"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": "The next floating puzzle showed up. What has been done to this letter?<br><img width='50%' src='./assests/images/9.png'>",
+    "options": [
+      {"text": "Turn"},
+      {"text": "Slide"},
+      {"text": "Flip"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": "A golden letter twirled gently: \"What has been done to this letter?\"<br><img width='50%' src='./assests/images/10.png'>",
+    "options": [
+      {"text": "Turn"},
+      {"text": "Slide"},
+      {"text": "Flip"}
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 13,
+    "question": "Three glowing pictures appeared: \"Which one shows a magical letter that has been turned?\"",
+    "options": [
+      {"image": "./assests/option/9.png"},
+      {"image": "./assests/option/10.png"},
+      {"image": "./assests/option/11.png"}
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 14,
+    "question": "Three puzzle cards floated in front of them: \"Which one shows the flip?\"",
+    "options": [
+      {"image": "./assests/option/12.png"},
+      {"image": "./assests/option/13.png"},
+      {"image": "./assests/option/14.png"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": "The last puzzle swirled and rotated in the air: \"Which image shows the letter sliding?\"",
+    "options": [
+      {"image": "./assests/option/15.png"},
+      {"image": "./assests/option/16.png"},
+      {"image": "./assests/option/17.png"}
+    ],
+    "answer": 2
+  }
+]
+
+
+      
+    }
+  ]
+}
